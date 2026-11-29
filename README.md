@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **RANDOM FACT**:  
-> There are only four words in the English language which end in dous: tremendous, horrendous, stupendous, and  hazardous.
+> It takes about 142.18 licks to reach the center of a Tootsie pop.
 
 <br>
 <br>
