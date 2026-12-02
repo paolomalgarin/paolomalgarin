@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **RANDOM FACT**:  
-> When we think of Big Ben in London, we think of the clock. Actually, it's the bell.
+> An ostrich’s eye is bigger than its brain.
 
 <br>
 <br>
