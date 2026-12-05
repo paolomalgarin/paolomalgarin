@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **RANDOM FACT**:  
-> The odds of being born male are about 51.2%, according to census.
+> The world's youngest parents were 8 and 9 and lived in China in 1910.
 
 <br>
 <br>
