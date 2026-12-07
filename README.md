@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **RANDOM FACT**:  
-> The world's youngest parents were 8 and 9 and lived in China in 1910.
+> In the great fire of London in 1666 half of London was burnt down but only 6 people were injured.
 
 <br>
 <br>
