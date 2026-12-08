@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **RANDOM FACT**:  
-> In the great fire of London in 1666 half of London was burnt down but only 6 people were injured.
+> A dime has 118 ridges around the edge. A quarter has 119.
 
 <br>
 <br>
